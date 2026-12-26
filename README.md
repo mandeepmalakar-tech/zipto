@@ -41,6 +41,8 @@ Long links are hard to share, hard to remember and easy to break. Zipto turns an
 
 **Architecture:** the React client calls an Express API, which reads and writes a MySQL database. A Redis cache can sit between the API and the database later for popular links.
 
+![URL shortener system design](screenshots/url_shortener_system_design.png)
+
 **Data model:** a single `links` table.
 
 ```sql
