@@ -78,7 +78,7 @@ CREATE TABLE links (
 ### Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/zipto.git
+git clone https://github.com/mandeepmalakar-tech/zipto.git
 cd zipto
 
 # backend
